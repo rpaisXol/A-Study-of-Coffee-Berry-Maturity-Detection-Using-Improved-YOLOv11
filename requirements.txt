@@ -1,0 +1,15 @@
+# Python 3.11 기준. GPU를 쓸 때는 torch와 torchvision의 CUDA 버전을 맞춰 먼저 설치한다.
+# DynamicDetect가 들어 있는 저장소의 ultralytics를 사용하므로 pip 설치 목록에서는 제외했다.
+torch==2.14.0
+torchvision==0.29.0
+filelock==4.2.4
+numpy==2.4.6
+matplotlib==3.11.2
+opencv-python==5.0.0.93
+pillow==13.0.0
+PyYAML==6.0.3
+requests==2.34.2
+psutil==7.2.2
+polars==1.44.2
+nvidia-ml-py==13.610.43
+ultralytics-thop==2.1.6

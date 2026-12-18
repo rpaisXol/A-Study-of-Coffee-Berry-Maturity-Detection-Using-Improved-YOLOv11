@@ -1,0 +1,13 @@
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 4
+names: ['overripe', 'ripe', 'semi_ripe', 'unripe']
+
+roboflow:
+  workspace: strawberry-vnobp
+  project: coffee_fruit
+  version: 3
+  license: CC BY 4.0
+  url: https://universe.roboflow.com/strawberry-vnobp/coffee_fruit/dataset/3

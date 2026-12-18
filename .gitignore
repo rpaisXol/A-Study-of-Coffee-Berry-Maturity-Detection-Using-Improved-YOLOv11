@@ -1,0 +1,46 @@
+# 가상환경과 로컬 편집기 설정
+.venv*/
+venv/
+.env
+.env.*
+!.env.example
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+/AGENTS.md
+/CLAUDE.md
+/.local/
+/tmp/
+
+# 파이썬 실행, 테스트, 패키지 빌드 중에 생기는 파일
+__pycache__/
+*.py[cod]
+.ruff_cache/
+.pytest_cache/
+.mypy_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.coverage*
+
+# 이미지와 라벨은 Roboflow에서 받고 클래스 순서가 담긴 data.yaml만 공유한다.
+/dataset/*
+!/dataset/data.yaml
+/datasets/
+*.cache
+
+# 학습 기록과 모델 가중치는 로컬에 보관한다.
+/runs/
+/weights/
+wandb/
+mlruns/
+*.log
+*.pt
+*.pth
+*.onnx
+*.engine
+*.torchscript
+*.safetensors
+*.zip
