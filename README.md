@@ -1,7 +1,5 @@
 # A Study of Coffee Berry Maturity Detection Using Improved YOLOv11 with EfficientNetV2 and Instance-Aware Repeat Factor Sampling in Smart Farms
 
-### IJIBC (2025) 논문 PyTorch 구현 코드 — Improved YOLOv11 · EfficientNetV2-S · Dynamic Head · IRFS
-
 ![Python](https://img.shields.io/badge/Python-3.11-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-2.14.0-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![TorchVision](https://img.shields.io/badge/TorchVision-0.29.0-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
